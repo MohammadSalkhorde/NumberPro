@@ -11,7 +11,7 @@ API_KEY = os.getenv("API_KEY")
 
 #====================================================================
 def services_page(request):
-    api_key = "702cbe2c72dcea78e29f944eb16d5f00"
+    api_key = API_KEY
     url = "https://api.numberland.ir/v2.php/"
     params = {
         "apikey": api_key,
@@ -220,7 +220,7 @@ def cancel_wait(request, number_id):
 # import requests
 # import time
 
-# API_KEY = "702cbe2c72dcea78e29f944eb16d5f00"
+# API_KEY is read from the environment (see .env.example)
 # BASE_URL = "https://api.numberland.ir/v2.php/"
 
 # # مرحله 1: درخواست خرید شماره
